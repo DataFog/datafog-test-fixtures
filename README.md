@@ -9,6 +9,7 @@ Fixtures live here, not in each project, when they're large or are evaluation re
 | Folder | Used by |
 | --- | --- |
 | [`browser-extension/pdf-112`](browser-extension/pdf-112) | The browser extension's PDF evaluation (`e2e/pdf-112.spec.ts` and `npm run test:pdf`): the issue 112 PDF, a 26-document synthetic corpus, and the [report](browser-extension/pdf-112/REPORT.md) with its evidence |
+| [`browser-extension/rampart-1.2.0`](browser-extension/rampart-1.2.0) | A record of the 1.2.0 Rampart and CNN detector comparison: the [report](browser-extension/rampart-1.2.0/RAMPART_EVALUATION.md) and its results. No test reads it |
 
 ## Using the fixtures
 
